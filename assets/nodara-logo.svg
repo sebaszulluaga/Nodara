@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="64" viewBox="0 0 330 64" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">NODARA</title><desc id="desc">Logotipo de NODARA, tecnología y seguridad empresarial.</desc>
+  <rect x="1" y="1" width="62" height="62" rx="15" stroke="#B9F36A" stroke-width="1.4"/>
+  <path d="M17 45V19h7.2l15.6 18.2V19H47v26h-7.1L24.2 26.8V45H17Z" fill="#F5F6F2"/>
+  <circle cx="47" cy="17" r="3" fill="#B9F36A"/>
+  <text x="82" y="42" fill="#F5F6F2" font-family="Arial,sans-serif" font-size="31" font-weight="700" letter-spacing="5">NODARA</text>
+  <circle cx="216" cy="17" r="3" fill="#B9F36A"/>
+</svg>

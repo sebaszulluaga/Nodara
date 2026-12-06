@@ -1,0 +1,21 @@
+PUBLICAR NODARA V2 EN GITHUB PAGES
+==================================
+
+1) Descomprime NODARA_Web_V2.zip.
+2) Abre config.js y cambia whatsappNumber. Usa 57 + tu número, solo dígitos.
+3) Completa contactEmail, legalName, nit y privacyEmail.
+4) Completa los campos [COMPLETAR] en privacidad.html. No uses el formulario públicamente mientras el aviso esté incompleto.
+5) Abre index.html en Chrome y prueba los enlaces, navegación y formulario.
+6) Entra a https://github.com/new y crea un repositorio público llamado nodara-web.
+7) Dentro del repositorio, usa Add file > Upload files.
+8) Sube el CONTENIDO de la carpeta NODARA_Web_V2: index.html, styles.css, app.js, config.js, privacidad.html, README.txt, GUIA_PUBLICACION.txt y la carpeta assets.
+9) Confirma que index.html quede en la raíz del repositorio.
+10) Ve a Settings > Pages.
+11) En Build and deployment, elige Deploy from a branch.
+12) Selecciona Branch: main y Folder: /(root). Pulsa Save.
+13) Espera a que GitHub muestre la dirección publicada.
+
+La URL tendrá este formato:
+https://TU-USUARIO.github.io/nodara-web/
+
+Para actualizar el sitio, vuelve a subir los archivos modificados y confirma el commit. GitHub Pages publicará la nueva versión.
