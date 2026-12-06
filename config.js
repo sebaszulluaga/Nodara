@@ -8,9 +8,9 @@ window.NODARA_CONFIG = {
   brandName: "NODARA",
   city: "Cali, Colombia",
   serviceArea: "Cali y municipios cercanos · Atención remota",
-  whatsappNumber: "",
-  contactEmail: "",
-  legalName: "[COMPLETAR: nombre o razón social del responsable]",
+  whatsappNumber: "573148143606",
+  contactEmail: "soporte@privadoya.com",
+  legalName: "Sebastian Zuluaga",
   nit: "[COMPLETAR: NIT si aplica]",
   privacyEmail: "[COMPLETAR: correo para consultas sobre datos personales]",
   privacyUrl: "privacidad.html"
